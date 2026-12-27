@@ -62,3 +62,4 @@ Learn the keyboard, then leave the mouse alone for a week. Adopt the directory h
 Total Commander is a product of Ghisler Software GmbH. Windows is a trademark of Microsoft Corporation. This page is an independent write-up and is not affiliated with or endorsed by the vendor.
 
 <!-- m:93773af031 -->
+
